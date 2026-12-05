@@ -13,7 +13,7 @@ Hola, soy Selene Mayorga👋
 
 ### Tecnologías y herramientas:
 
-- Lenguajes:
+. Lenguajes:
 
 <img src="java.png" alt="Java" width="30px"> Java <img src="Microsoft_SQL_Server_2025_icon.svg.png" alt="SQLServer" width="30px"> SQLServer
 
