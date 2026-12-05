@@ -21,6 +21,11 @@ Lenguajes:
 
 <img src="css.png" alt="CSS" width="30px"> CSS 
 
+Desarrollo backend:
+
+<img src="spring.png" alt="Spring" width="30px"> Spring Boot
+
+
 Herramientas:
 
 <img src="Eclipse.png" alt="HTML" width="30px"> Eclipse
