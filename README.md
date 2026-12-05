@@ -1,6 +1,6 @@
 <h1>
 <img src="logo.png" alt="Logo" width="40px">
-Hola, soy Selene 👋
+Hola, soy Selene Mayorga👋
 </h1>
 
 🎓 Estudiante de Computación e Informática en Cibertec, enfocada en el aprendizaje de desarrollo de software, bases de datos y tecnologías web.
@@ -9,13 +9,14 @@ Hola, soy Selene 👋
   <img src="banner.png" width="100%">
 </p>
 
-⤷ Actualmente estoy fortaleciendo mis conocimientos en programación, bases de datos y desarrollo web mediante proyectos académicos. Me interesa seguir desarrollando mis habilidades técnicas y contribuir en la creación de soluciones tecnológicas que generen valor para los usuarios. 
+⤷ Actualmente estoy fortaleciendo mis conocimientos en programación, desarrollo de aplicaciones web y bases de datos. Me interesa seguir aprendiendo y participar en proyectos donde pueda aplicar mis conocimientos y adquirir experiencia profesional.
 
 ### Tecnologías y herramientas:
 
+Lenguajes:
 <img src="java.png" alt="Java" width="30px"> Java <img src="Microsoft_SQL_Server_2025_icon.svg.png" alt="SQLServer" width="30px"> SQLServer
 
-<img src="Logo_PostgreSQL.png" alt="PostgreSQL" width="30px"> PostgreSQL    <img src="html.png" alt="HTML" width="30px"> HTML
+<img src="Logo_PostgreSQL.png" alt="PostgreSQL" width="30px"> PostgreSQL <img src="html.png" alt="HTML" width="30px"> HTML
 
 <img src="css.png" alt="CSS" width="30px"> CSS <img src="Eclipse.png" alt="HTML" width="30px"> Eclipse
 
