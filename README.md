@@ -27,6 +27,8 @@ Bases de datos:
 
 <img src="Microsoft_SQL_Server_2025_icon.svg.png" alt="SQLServer" width="30px"> SQLServer <img src="Logo_PostgreSQL.png" alt="PostgreSQL" width="30px"> PostgreSQL 
 
+<img src="MySQL.png" alt="MySQL" width="30px"> MySQL 
+
 Herramientas:
 
 <img src="Eclipse.png" alt="HTML" width="30px"> Eclipse
