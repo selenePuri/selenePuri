@@ -21,7 +21,7 @@ Lenguajes:
 
 Desarrollo backend:
 
-<img src="spring.webp" alt="Spring" width="30px"> Spring Boot
+<img src="spring.webp" alt="Spring" width="30px"> Spring Boot, Spring MVC y Spring Data JPA
 
 Bases de datos:
 
