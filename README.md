@@ -31,9 +31,9 @@ Bases de datos:
 
 Herramientas:
 
-<img src="Eclipse.png" alt="HTML" width="30px"> Eclipse
+<img src="Eclipse.png" alt="HTML" width="30px"> Eclipse <img src="NetBeans.png" alt="HTML" width="30px"> NetBeans
 
-<img src="NetBeans.png" alt="HTML" width="30px"> NetBeans
+<img src="IntelliJIDE.webp" alt="IntelliJIDE" width="30px"> IntelliJ IDE
 
 ### Actualmente aprendiendo:
 
