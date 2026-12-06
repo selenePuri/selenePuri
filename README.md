@@ -37,13 +37,12 @@ Herramientas:
 
 ### Actualmente aprendiendo:
 
-* Desarrollo de aplicaciones web
-* Modelado y gestión de bases de datos
-* Spring Boot
-* Linux
-* MySQL
+* Desarrollo backend con Java y Spring Boot
+* Buenas prácticas de programación y arquitectura de software
+* Consultas y administración de bases de datos SQL
+* Uso de Git y GitHub para gestionar proyectos
 
-### Meta Profesional:
+### Mis objetivos:
 
 Busco seguir adquiriendo experiencia mediante proyectos académicos y prácticas preprofesionales que me permitan fortalecer mis conocimientos técnicos y crecer profesionalmente en el área de desarrollo de software.
 
