@@ -13,7 +13,7 @@ Hola, soy Selene Mayorga👋
 
 ### Tecnologías y herramientas:
 
-Lenguajes:
+#### Lenguajes:
 
 <img src="java.png" alt="Java" width="30px"> Java <img src="html.png" alt="HTML" width="30px"> HTML
 
