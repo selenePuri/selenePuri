@@ -15,7 +15,7 @@ Hola, soy Selene Mayorga👋
 
 Lenguajes:
 
-<img src="java.png" alt="Java" width="30px"> Java <img src="Logo_PostgreSQL.png" alt="PostgreSQL" width="30px"> PostgreSQL <img src="html.png" alt="HTML" width="30px"> HTML
+<img src="java.png" alt="Java" width="30px"> Java <img src="html.png" alt="HTML" width="30px"> HTML
 
 <img src="css.png" alt="CSS" width="30px"> CSS 
 
@@ -25,7 +25,7 @@ Desarrollo backend:
 
 Bases de datos:
 
-<img src="Microsoft_SQL_Server_2025_icon.svg.png" alt="SQLServer" width="30px"> SQLServer
+<img src="Microsoft_SQL_Server_2025_icon.svg.png" alt="SQLServer" width="30px"> SQLServer <img src="Logo_PostgreSQL.png" alt="PostgreSQL" width="30px"> PostgreSQL 
 
 Herramientas:
 
