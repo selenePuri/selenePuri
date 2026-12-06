@@ -19,17 +19,17 @@ Hola, soy Selene Mayorga👋
 
 <img src="css.png" alt="CSS" width="30px"> CSS 
 
-Desarrollo backend:
+#### Desarrollo backend:
 
 <img src="spring.webp" alt="Spring" width="30px"> Spring Boot, Spring MVC y Spring Data JPA
 
-Bases de datos:
+#### Bases de datos:
 
 <img src="Microsoft_SQL_Server_2025_icon.svg.png" alt="SQLServer" width="30px"> SQLServer <img src="Logo_PostgreSQL.png" alt="PostgreSQL" width="30px"> PostgreSQL 
 
 <img src="MySQL.png" alt="MySQL" width="30px"> MySQL 
 
-Herramientas:
+#### Herramientas:
 
 <img src="Eclipse.png" alt="HTML" width="30px"> Eclipse <img src="NetBeans.png" alt="HTML" width="30px"> NetBeans
 
