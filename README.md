@@ -23,7 +23,7 @@ Lenguajes:
 
 Desarrollo backend:
 
-<img src="spring.png" alt="Spring" width="30px"> Spring Boot
+<img src="spring.webp" alt="Spring" width="30px"> Spring Boot
 
 
 Herramientas:
