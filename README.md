@@ -44,7 +44,10 @@ Herramientas:
 
 ### Mis objetivos:
 
-Busco seguir adquiriendo experiencia mediante proyectos académicos y prácticas preprofesionales que me permitan fortalecer mis conocimientos técnicos y crecer profesionalmente en el área de desarrollo de software.
+* Conseguir mis primeras prácticas preprofesionales en el área de desarrollo de software.
+* Fortalecer mis conocimientos en Java y desarrollo backend.
+* Participar en proyectos reales y trabajar en equipo.
+* Construir un portafolio de proyectos que refleje mi crecimiento profesional.
 
 ### Contacto:
 
